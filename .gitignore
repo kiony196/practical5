@@ -1,0 +1,13 @@
+.vs/
+bin/
+obj/
+packages/
+
+*.csproj.user
+*.user
+
+Debug/
+Release/
+
+*.suo
+*.userprefs
